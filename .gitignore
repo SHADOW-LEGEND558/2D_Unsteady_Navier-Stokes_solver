@@ -1,0 +1,22 @@
+*.gif
+!Results/demo_animation.gif
+*.png
+!Results/Domain.png
+*.jpg
+*.jpeg
+*.svg
+*.webp
+*.bmp
+*.tiff
+*.mp4
+
+# !Results/.gitkeep
+
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+.DS_Store
+.idea/
+.vscode/
